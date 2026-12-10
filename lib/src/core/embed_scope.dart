@@ -1,5 +1,5 @@
 import 'package:flutter_oembed/src/cache/in_memory_cache_provider.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_oembed/src/core/embed_cache_provider.dart';
 import 'package:flutter_oembed/src/core/embed_service_interface.dart';
 import 'package:flutter_oembed/src/models/params/base_embed_params.dart';

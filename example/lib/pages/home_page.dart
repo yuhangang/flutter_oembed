@@ -10,7 +10,7 @@ import 'package:embed_example/models/sample_data.dart';
 import 'package:embed_example/pages/details_page.dart';
 import 'package:embed_example/widgets/config_menu_action.dart';
 import 'package:embed_example/utils/platform_utils.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_oembed/flutter_oembed.dart';
 

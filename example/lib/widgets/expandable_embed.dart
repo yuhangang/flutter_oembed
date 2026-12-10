@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A wrapper widget that can collapse its child to a fixed height.
 class ExpandableEmbed extends StatefulWidget {

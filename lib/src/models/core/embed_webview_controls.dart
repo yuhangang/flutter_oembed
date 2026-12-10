@@ -28,18 +28,13 @@ class EmbedWebViewControls {
 
   const EmbedWebViewControls({
     required this.controller,
-    required Future<void> Function() onReload,
-    required Future<void> Function() onUpdateHeight,
-    required Future<void> Function() onPause,
-    required Future<void> Function() onResume,
-    required Future<void> Function() onMute,
-    required Future<void> Function() onUnmute,
-  })  : _onReload = onReload,
-        _onUpdateHeight = onUpdateHeight,
-        _onPause = onPause,
-        _onResume = onResume,
-        _onMute = onMute,
-        _onUnmute = onUnmute;
+    required this._onReload,
+    required this._onUpdateHeight,
+    required this._onPause,
+    required this._onResume,
+    required this._onMute,
+    required this._onUnmute,
+  });
 
   /// Reloads the embed content.
   Future<void> reload() => _onReload();

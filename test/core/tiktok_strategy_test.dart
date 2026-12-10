@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_oembed/flutter_oembed.dart';
 import 'package:flutter_oembed/src/core/provider_strategies.dart';
 import 'package:flutter_oembed/src/models/core/embed_renderer.dart';
