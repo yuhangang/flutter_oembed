@@ -1,6 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_oembed/flutter_oembed.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:embed_example/utils/settings_controller.dart';
 import 'package:embed_example/utils/url_launcher_utils.dart';
@@ -110,9 +109,7 @@ class _MyAppState extends State<MyApp> {
                 useMaterial3: true,
               ),
               localizationsDelegates: const [
-                GlobalMaterialLocalizations.delegate,
-                GlobalWidgetsLocalizations.delegate,
-                GlobalCupertinoLocalizations.delegate,
+                ...GlobalMaterialLocalizations.delegates,
                 FlutterQuillLocalizations.delegate,
               ],
               supportedLocales: const [

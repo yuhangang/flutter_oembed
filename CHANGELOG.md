@@ -1,3 +1,9 @@
+## Unreleased
+
+- **Material library**: Migrated from `package:flutter/material.dart`, which Flutter 3.50 deprecates, to `package:material_ui`. Apps that use the package must be on `material_ui` too.
+- **SDK floor**: Requires Dart 3.13 and Flutter 3.47, the minimum `material_ui` 1.13.0 supports. `EmbedWebViewControls` now uses private named initializing formals; its constructor parameters are unchanged.
+- **Example**: Uses `GlobalMaterialLocalizations.delegates` from `material_ui`.
+
 ## 1.0.1-beta.2
 
 - Second beta release

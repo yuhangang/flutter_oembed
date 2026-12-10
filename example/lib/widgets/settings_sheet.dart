@@ -1,5 +1,5 @@
 import 'package:embed_example/utils/settings_controller.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_oembed/flutter_oembed.dart';
 
 class VideoSettingsSheet extends StatefulWidget {
